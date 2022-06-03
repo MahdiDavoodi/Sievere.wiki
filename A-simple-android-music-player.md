@@ -1,1 +1,0 @@
-The whole purpose of this project for me is to start learning android development in a more serious way. I want to start working on projects that I can share Google play store. So this will be the first!
