@@ -1,4 +1,0 @@
-#### Sievere | Android music player.
-
-
-
